@@ -1,0 +1,91 @@
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.exe
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.deps.json
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.runtimeconfig.json
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.pdb
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\0Harmony.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\SPTarkov.Common.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\SPTarkov.DI.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\SPTarkov.Server.Core.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\TraktorPerks.Server.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\SemanticVersioning.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\System.IO.Hashing.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\Spectre.Console.Ansi.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\Spectre.Console.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\FastCloner.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\Mono.Cecil.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\MonoMod.Backports.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\MonoMod.Utils.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\MonoMod.RuntimeDetour.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\MonoMod.Core.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\Mono.Cecil.Mdb.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\Mono.Cecil.Pdb.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\Mono.Cecil.Rocks.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\ZLinq.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\ZLogger.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\MonoMod.ILHelpers.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\MonoMod.Iced.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\Utf8StringInterpolation.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\TraktorPerks.Server.pdb
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\SPTarkov.Server.Core.xml
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\SPTarkov.DI.xml
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\bin\Debug\net10.0\SPTarkov.Common.xml
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.csproj.AssemblyReference.cache
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.AssemblyInfoInputs.cache
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.AssemblyInfo.cs
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.csproj.CoreCompileInputs.cache
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\TraktorP.E85D49B8.Up2Date
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\refint\TraktorPerks.Tests.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.pdb
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.genruntimeconfig.cache
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Tests\obj\Debug\net10.0\ref\TraktorPerks.Tests.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.exe
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.deps.json
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.runtimeconfig.json
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\TraktorPerks.Tests.pdb
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\0Harmony.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\SPTarkov.Common.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\SPTarkov.DI.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\SPTarkov.Server.Core.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\TraktorPerks.Server.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\SemanticVersioning.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\System.IO.Hashing.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\Spectre.Console.Ansi.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\Spectre.Console.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\FastCloner.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\Mono.Cecil.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\MonoMod.Backports.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\MonoMod.Utils.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\MonoMod.RuntimeDetour.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\MonoMod.Core.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\Mono.Cecil.Mdb.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\Mono.Cecil.Pdb.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\Mono.Cecil.Rocks.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\ZLinq.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\ZLogger.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\MonoMod.ILHelpers.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\MonoMod.Iced.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\Utf8StringInterpolation.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\TraktorPerks.Server.pdb
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\SPTarkov.Server.Core.xml
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\SPTarkov.DI.xml
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\SPTarkov.Common.xml
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.csproj.AssemblyReference.cache
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.AssemblyInfoInputs.cache
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.AssemblyInfo.cs
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.csproj.CoreCompileInputs.cache
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\TraktorP.E85D49B8.Up2Date
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.dll
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\refint\TraktorPerks.Tests.dll
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.pdb
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\TraktorPerks.Tests.genruntimeconfig.cache
+C:\Projects\Traktor Perks\Tests\obj\Debug\net10.0\ref\TraktorPerks.Tests.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\config.json
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\TraktorPerks.Server.staticwebassets.endpoints.json
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\FikaServer.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\FikaShared.dll
+C:\Projects\Traktor Perks\Tests\bin\Debug\net10.0\WeaponDefaults.json

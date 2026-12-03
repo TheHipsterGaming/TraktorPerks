@@ -1,0 +1,106 @@
+@using Microsoft.AspNetCore.Components
+@using Microsoft.AspNetCore.Components.Web
+@using TraktorPerks
+@using TraktorPerks.Server
+
+@{
+    var selected = Integration.Manual(Draft,Nato).ToHashSet(StringComparer.OrdinalIgnoreCase);
+    var automatic = Nato ? Integration.AishiWeapons : new HashSet<string>();
+    var available = Integration.Weapons.Where(w => (!selectedOnly || selected.Contains(w.Id) || automatic.Contains(w.Id)) &&
+        (source.Length==0 || Integration.WeaponInSource(w.Id,source)) &&
+        (search.Length == 0 || w.Name.Contains(search,StringComparison.OrdinalIgnoreCase) || w.Id.Contains(search,StringComparison.OrdinalIgnoreCase))).ToArray();
+}
+<fieldset><legend>@(Nato ? "UNTAR CPL / NATO WEAPONS" : "RUAF EFREITOR / EASTERN WEAPONS")</legend>
+    <p>Choose the weapon templates affected by this perk's reload, ergonomics and recoil bonuses. Changes stay in this draft until Save settings.</p>
+    <button type="button" @onclick="UseAutomatic">USE AUTOMATIC DETECTION</button>
+    <p>@((Nato ? Draft.UntarWeapons : Draft.EfreitorWeapons)==null ? "Automatic mode: matching weapons from all four detected sources are selected, plus available Skills Extended entries." : "Manual mode: your saved choices are used. Add detected source groups below or return to automatic mode.")</p>
+    <div class="caps">
+    @foreach (var group in Integration.WeaponSources)
+    {
+        int count=Nato ? group.NatoCount : group.EasternCount;
+        <div class="weapon-source"><strong>@group.Name</strong><p>@(group.Installed ? count+" matching / "+group.Count+" registered weapons" : "Not installed")</p>
+            <button type="button" disabled="@(!group.Installed || count==0)" @onclick="() => AddDetected(group.Key)">ADD DETECTED (@count)</button></div>
+    }
+    </div>
+    @if (Integration.SkillsExtended)
+    {
+        <h3>SKILLS EXTENDED / @(Nato ? "NATO" : "EASTERN") LIST TRANSFER</h3>
+        <div><button type="button" @onclick="() => Import(false)">IMPORT ADD</button>
+            <button type="button" @onclick="() => Import(true)">IMPORT OVERRIDE</button></div>
+        <p>Import Add merges Skills Extended's list into this Traktor draft. Import Override replaces the editable draft list. Save settings to apply either import. Explicit UNTAR/RUAF template assignments take priority over imported group labels and general Aishi eligibility.</p>
+        <div><button type="button" disabled="@Exporting" @onclick="() => ExportCurrent(false)">EXPORT ADD</button>
+            <button type="button" disabled="@Exporting" @onclick="() => ExportCurrent(true)">EXPORT OVERRIDE</button></div>
+        <p>Export Add preserves Skills Extended's existing entries. Export Override replaces its @(Nato ? "NATO" : "Eastern") list with the current selection and removes entries not selected, including clearing it when the selection is empty. Exports save immediately and include automatic Aishi UNTAR weapons. The other group and unrelated settings are preserved. Restart connected game clients after exporting.</p>
+    }
+    else { <p>Skills Extended is not installed. Built-in automatic detection works independently.</p> }
+    @if (Nato && Integration.Aishi)
+    {
+        <p>@Integration.AishiWeapons.Count Aishi weapon templates are automatically eligible for UNTAR, excluding explicit RUAF-only assignments. Presets that share a base template make all weapons using that template eligible.</p>
+    }
+    <div class="weapon-tools"><select aria-label="Filter weapon source" @bind="source"><option value="">All sources</option>
+        @foreach (var group in Integration.WeaponSources) { <option value="@group.Key">@group.Name</option> }
+        </select><input type="search" aria-label="Search weapon names or IDs" placeholder="Search weapons by name or template ID" @bind="search" @bind:event="oninput" />
+        <label><input type="checkbox" @bind="selectedOnly" /> Selected weapons only</label></div>
+    <p>@selected.Union(automatic).Count() eligible · @available.Length shown</p>
+    <div class="weapon-list">
+    @foreach (var weapon in available)
+    {
+        bool auto = automatic.Contains(weapon.Id);
+        bool allowed=WeaponAssignments.Allowed(weapon.Id,Nato);
+        <label @key="weapon.Id"><input type="checkbox" checked="@(selected.Contains(weapon.Id) || auto)" disabled="@(auto || !allowed)" @onchange="e => Toggle(weapon.Id,e.Value is true)" />
+            <span><strong>@weapon.Name</strong><small>@weapon.Id · @(Integration.WeaponSourceLabel(weapon.Id) is var label && label.Length>0 ? label : "Other / manual")</small></span>
+            @if (!allowed) { <em>@(Nato ? "RUAF ONLY" : "UNTAR ONLY")</em> }
+            else if (auto) { <em>AISHI / AUTOMATIC</em> }
+        </label>
+    }
+    @if (available.Length == 0) { <p>No matching weapons. Clear the search/source filter or turn off Selected weapons only to browse the full weapon database.</p> }
+    </div>
+</fieldset>
+
+@code {
+    [Parameter,EditorRequired] public PerkSettings Draft { get; set; } = null!;
+    [Parameter,EditorRequired] public IntegrationCatalog Integration { get; set; } = null!;
+    [Parameter] public bool Nato { get; set; }
+    [Parameter] public EventCallback<string> Notice { get; set; }
+    [Parameter] public EventCallback<SkillsExportRequest> Export { get; set; }
+    [Parameter] public bool Exporting { get; set; }
+    private string search = "";
+    private string source = "";
+    private bool selectedOnly;
+    private void Set(IEnumerable<string> ids)
+    {
+        string[] list=ids.Distinct(StringComparer.OrdinalIgnoreCase).Order().ToArray();
+        if (Nato) Draft.UntarWeapons=list; else Draft.EfreitorWeapons=list;
+        WeaponAssignments.Normalize(Draft);
+    }
+    private async Task Toggle(string id,bool enabled)
+    {
+        if (!WeaponAssignments.Allowed(id,Nato))
+        { await Notice.InvokeAsync("This weapon is assigned to the other perk group."); return; }
+        var ids=Integration.Manual(Draft,Nato).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        if (enabled) ids.Add(id); else ids.Remove(id);
+        Set(ids);
+        await Notice.InvokeAsync("Weapon list edited. Save settings to apply.");
+    }
+    private async Task Import(bool overwrite)
+    {
+        try
+        {
+            var imported=Integration.ImportSkills(Nato);
+            Set(overwrite ? imported : Integration.Manual(Draft,Nato).Concat(imported));
+            await Notice.InvokeAsync(overwrite ? "Skills Extended list replaced this tab's editable draft list. Save settings to apply." : "Skills Extended list added to this draft. Save settings to apply.");
+        }
+        catch (Exception error) { await Notice.InvokeAsync(error.Message); }
+    }
+    private Task ExportCurrent(bool overwrite) => Export.InvokeAsync(new SkillsExportRequest(Nato,overwrite));
+    private async Task AddDetected(string sourceKey)
+    {
+        Set(Integration.Manual(Draft,Nato).Concat(Integration.DetectWeapons(Nato,sourceKey)));
+        await Notice.InvokeAsync("Detected source weapons added to this draft. Save settings to apply.");
+    }
+    private async Task UseAutomatic()
+    {
+        if (Nato) Draft.UntarWeapons=null; else Draft.EfreitorWeapons=null;
+        await Notice.InvokeAsync("Automatic weapon detection enabled in this draft. Save settings to apply.");
+    }
+}

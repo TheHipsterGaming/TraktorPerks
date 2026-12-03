@@ -1,0 +1,69 @@
+{
+  "Schema": 2,
+  "Revision": 1,
+  "Profile": "222222222222222222222222",
+  "Points": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "Slots": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "Unlocks": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "Rewards": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "QuestUnlocks": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "LastPrestige": 0
+}

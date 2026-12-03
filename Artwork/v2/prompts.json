@@ -1,0 +1,252 @@
+{
+  "generator": "built-in image_gen",
+  "stylePrompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: ",
+  "productReference": "https://www.thetacsac.com/products/the-tacsac/",
+  "runtimeSize": 256,
+  "conversion": "Tools/ImportGeneratedIcons.ps1: alpha-preserving resample only; raw originals unchanged.",
+  "icons": [
+    {
+      "index": 0,
+      "name": "Damage reduction",
+      "subject": "A sturdy symmetrical angular combat shield with a strong checkmark inset in its face. Retain the shield-and-check concept.",
+      "file": "source/perk-00.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Subject: A sturdy symmetrical angular combat shield with a strong checkmark inset in its face. Retain the shield-and-check concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-d4083d4c-595b-42f7-9e19-4e2ff7985f9d.png"
+    },
+    {
+      "index": 1,
+      "name": "Stamina regeneration",
+      "subject": "A fully clothed adult man sprinting, full body in side view, with three speed streaks trailing behind him.",
+      "file": "source/perk-01.png",
+      "prompt": "Create ONE finished game UI perk emblem for STAMINA REGENERATION: a fully clothed adult man sprinting to the right in convincing athletic running anatomy, full body visible, three horizontal speed streaks trailing behind him. Reference image is ONLY a style reference for an existing Escape from Tarkov-inspired military menu. Produce a noticeably more polished, professionally illustrated icon than those simple sketches: bold detailed white ink silhouette, disciplined engraving/stencil cutouts, sharp contours and confident anatomy, strong small-size legibility. Monochrome white and very light gray only, transparent negative-space detail, no color. This standalone emblem will be tinted ivory or muted gold by the game and displayed at 60-100 pixels. Center the complete symbol in a square 1024x1024 canvas with 12% empty transparent margin. Genuine transparent background. NO hexagon, border, badge frame, lettering, numbers, label, watermark, backdrop, shadow, floor, gun, or extra objects. Exactly one icon.",
+      "reference": "Artwork/v1 contact sheet",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-413fab23-ad51-4eee-bcc0-bcdc521e7451.png"
+    },
+    {
+      "index": 2,
+      "name": "Passive health regeneration",
+      "subject": "A bold medical cross enclosed by a clean circular medical insignia. Retain the cross-and-circle concept.",
+      "file": "source/perk-02.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Subject: A bold medical cross enclosed by a clean circular medical insignia. Retain the cross-and-circle concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-0017909c-f2e1-46b9-aa8c-5231d0b80cb7.png"
+    },
+    {
+      "index": 3,
+      "name": "Metabolism reduction",
+      "subject": "One powerful angular lightning bolt, clean confident zigzag silhouette.",
+      "file": "source/perk-03.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Subject: One powerful angular lightning bolt, clean confident zigzag silhouette.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-2092824d-a813-4f45-8320-2eda9a6acf8c.png"
+    },
+    {
+      "index": 4,
+      "name": "Recoil reduction",
+      "subject": "A precise weapon aiming reticle with four interrupted crosshair arms, a central ring and a small counter-recoil directional arrow. Retain the reticle concept.",
+      "file": "source/perk-04.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Subject: A precise weapon aiming reticle with four interrupted crosshair arms, a central ring and a small counter-recoil directional arrow. Retain the reticle concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-8370f66e-5dd0-417a-83e3-9ce99f563542.png"
+    },
+    {
+      "index": 5,
+      "name": "Ergonomics",
+      "subject": "The TAC-SAC novelty polymer Picatinny rail accessory as an object, centered upright. A compact horizontal rectangular rail clamp above a short neck and a hanging pair of two rounded ovoid polymer lobes, with a central crease and subtle moulded ridges. Recognizable manufactured tactical novelty product, not a human body part. No gun or person.",
+      "file": "source/perk-05.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: The TAC-SAC novelty polymer Picatinny rail accessory as an object, centered upright. A compact horizontal rectangular rail clamp above a short neck and a hanging pair of two rounded ovoid polymer lobes, with a central crease and subtle moulded ridges. Recognizable manufactured tactical novelty product, not a human body part. No gun or person.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-66b5c11e-79cb-499f-b030-fb4ffb928c83.png"
+    },
+    {
+      "index": 6,
+      "name": "Medkit usage speed",
+      "subject": "A rugged fabric military first-aid bag with top carry handle, zipper seams, reinforced corners and a bold medical cross on its front. Retain the medkit concept.",
+      "file": "source/perk-06.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A rugged fabric military first-aid bag with top carry handle, zipper seams, reinforced corners and a bold medical cross on its front. Retain the medkit concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-625d0daf-0aab-4040-ae4f-26ab3ba1a8b3.png"
+    },
+    {
+      "index": 7,
+      "name": "Carry capacity",
+      "subject": "A compact military assault backpack front view with top carry loop, shoulder-strap hints, one front pouch and restrained MOLLE webbing. Retain the backpack concept.",
+      "file": "source/perk-07.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A compact military assault backpack front view with top carry loop, shoulder-strap hints, one front pouch and restrained MOLLE webbing. Retain the backpack concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-46490615-1ca3-4a0f-af86-22e7c9fb9f19.png"
+    },
+    {
+      "index": 8,
+      "name": "Combat skill XP",
+      "subject": "A military dogtag: one rounded rectangular dog tag with a small punched corner hole and a short loop of ball-chain. A few recessed identification lines but absolutely no readable letters or numbers.",
+      "file": "source/perk-08.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A military dogtag: one rounded rectangular dog tag with a small punched corner hole and a short loop of ball-chain. A few recessed identification lines but absolutely no readable letters or numbers.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-297f32f0-753c-4a6c-ad1e-144419092afa.png"
+    },
+    {
+      "index": 9,
+      "name": "Weapon mastery XP",
+      "subject": "A clean five-point mastery star above two short downward ribbon tails. Retain the star-with-award-ribbons concept.",
+      "file": "source/perk-09.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A clean five-point mastery star above two short downward ribbon tails. Retain the star-with-award-ribbons concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-39177701-1f39-4040-b48f-cfaee1a21442.png"
+    },
+    {
+      "index": 10,
+      "name": "Weapon skill XP",
+      "subject": "An accurate modern M4-style assault rifle in side profile: stock, receiver, pistol grip, magazine, handguard and long barrel all clearly recognizable. Retain the rifle concept.",
+      "file": "source/perk-10.png",
+      "prompt": "Polish this existing game-menu icon into a high-quality white-ink engraved emblem. Preserve its subject and overall composition. Strong crisp silhouette, pale gray engraved accents, controlled fine detail, professional small-size legibility. Isolated complete emblem centered with generous margin on a genuine transparent background. No text, border or extra objects.",
+      "reference": "Artwork/v1/perk-10.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-7ec3fb52-0fae-488b-be06-1db1910aeca1.png"
+    },
+    {
+      "index": 11,
+      "name": "Physical skill XP",
+      "subject": "A strong anatomically convincing flexed adult bicep and clenched fist in classic side-view muscle pose. One arm only, no torso.",
+      "file": "source/perk-11.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A strong anatomically convincing flexed adult bicep and clenched fist in classic side-view muscle pose. One arm only, no torso.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-826793ed-7d06-4af4-b99b-f911785be106.png"
+    },
+    {
+      "index": 12,
+      "name": "Mental skill XP",
+      "subject": "A symmetrical human brain with convincing cerebral folds and central divide, frontal view. Retain the brain concept.",
+      "file": "source/perk-12.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A symmetrical human brain with convincing cerebral folds and central divide, frontal view. Retain the brain concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-a7492a1c-35a6-486a-9a08-3c520829ab2e.png"
+    },
+    {
+      "index": 13,
+      "name": "Practical skill XP",
+      "subject": "A rugged open-ended mechanic's spanner diagonally oriented with recognizable jaws and handle. Retain the wrench concept.",
+      "file": "source/perk-13.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A rugged open-ended mechanic's spanner diagonally oriented with recognizable jaws and handle. Retain the wrench concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-117697c8-15ae-49b5-855b-e557b4e7ef43.png"
+    },
+    {
+      "index": 14,
+      "name": "RUAF Efreitor",
+      "subject": "An accurately recognizable Kalashnikov AKM rifle in clean side profile with curved magazine, full stock, gas tube and long barrel. A distinct five-point star centered above the rifle. The rifle and star are separate, balanced elements; no other insignia.",
+      "file": "source/perk-14.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: An accurately recognizable Kalashnikov AKM rifle in clean side profile with curved magazine, full stock, gas tube and long barrel. A distinct five-point star centered above the rifle. The rifle and star are separate, balanced elements; no other insignia.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-feb84c59-2352-47b6-aa28-108b1275d8db.png"
+    },
+    {
+      "index": 15,
+      "name": "Attending",
+      "subject": "A professional stethoscope, two angled earpieces above flexible curved tubing forming a U shape, with one round metal chestpiece. Recognizable medical instrument.",
+      "file": "source/perk-15.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A professional stethoscope, two angled earpieces above flexible curved tubing forming a U shape, with one round metal chestpiece. Recognizable medical instrument.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-7a8c9689-663c-436b-a3f7-2e13fd48b40a.png"
+    },
+    {
+      "index": 16,
+      "name": "Free Spirit",
+      "subject": "One graceful coconut palm tree, curved textured trunk and a balanced fan of sweeping palm fronds. Full tree visible, no beach, island or sun.",
+      "file": "source/perk-16.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: One graceful coconut palm tree, curved textured trunk and a balanced fan of sweeping palm fronds. Full tree visible, no beach, island or sun.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-456fbee6-71d2-4f39-a85a-9f95f6b40231.png"
+    },
+    {
+      "index": 17,
+      "name": "Addict",
+      "subject": "One detailed medical syringe diagonally oriented with finger flange, plunger, barrel, needle and a small round pill below-left. Retain syringe-and-pill concept.",
+      "file": "source/perk-17.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: One detailed medical syringe diagonally oriented with finger flange, plunger, barrel, needle and a small round pill below-left. Retain syringe-and-pill concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-d208fed1-ce38-4ce6-a0a8-5b5efd145e53.png"
+    },
+    {
+      "index": 18,
+      "name": "UNTAR CPL",
+      "subject": "Military corporal rank insignia consisting of exactly TWO stacked upward-pointing chevrons. Two thick parallel chevrons with clear separation, symmetrical and centred. No helmet, shield, star, letters, rocker or third chevron.",
+      "file": "source/perk-18.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: Military corporal rank insignia consisting of exactly TWO stacked upward-pointing chevrons. Two thick parallel chevrons with clear separation, symmetrical and centred. No helmet, shield, star, letters, rocker or third chevron.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-2a53d60e-0683-4a54-b71d-fa82eff1dc82.png"
+    },
+    {
+      "index": 19,
+      "name": "WeaponSmith",
+      "subject": "A mechanic's spanner crossed with a modern rifle barrel/receiver silhouette, clearly recognizable weapon maintenance emblem. Retain the crossed weapon-and-wrench concept.",
+      "file": "source/perk-19.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A mechanic's spanner crossed with a modern rifle barrel/receiver silhouette, clearly recognizable weapon maintenance emblem. Retain the crossed weapon-and-wrench concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-8de9fa11-2c9f-428d-beab-2530f0376e0d.png"
+    },
+    {
+      "index": 20,
+      "name": "Model",
+      "subject": "A realistic tactical plate carrier armor vest, front view, with shoulder straps, neck opening, armholes and three restrained horizontal MOLLE rows. Retain the armor vest concept.",
+      "file": "source/perk-20.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A realistic tactical plate carrier armor vest, front view, with shoulder straps, neck opening, armholes and three restrained horizontal MOLLE rows. Retain the armor vest concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-0efde6c3-03c3-4ea1-b7b2-f8b6cfc2605b.png"
+    },
+    {
+      "index": 21,
+      "name": "Well Fed",
+      "subject": "A clean round dinner plate with a smaller inner ring, a fork to the left and a table knife to the right. Retain the plate-and-cutlery concept.",
+      "file": "source/perk-21.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A clean round dinner plate with a smaller inner ring, a fork to the left and a table knife to the right. Retain the plate-and-cutlery concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-cb54a367-3349-40bc-8899-5330ee19c02e.png"
+    },
+    {
+      "index": 22,
+      "name": "Gladiator",
+      "subject": "A classical straight sword angled upward beside a small sturdy shield, with a defined crossguard and hilt. Retain sword-and-shield concept.",
+      "file": "source/perk-22.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A classical straight sword angled upward beside a small sturdy shield, with a defined crossguard and hilt. Retain sword-and-shield concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-04735a14-46ff-4c97-9044-35f037c670c5.png"
+    },
+    {
+      "index": 23,
+      "name": "Simp",
+      "subject": "Two large upright cargo pockets side by side in the UPPER HALF, flap seams and small buttons visible. Beneath the pockets in the LOWER HALF is one fully clothed adult man on all fours, clearly on hands and knees in side profile, entire figure visible. The pockets must be above the man. Neutral figurative pictogram pose, no sexual activity, no nudity, no extra people.",
+      "file": "source/perk-23.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: Two large upright cargo pockets side by side in the UPPER HALF, flap seams and small buttons visible. Beneath the pockets in the LOWER HALF is one fully clothed adult man on all fours, clearly on hands and knees in side profile, entire figure visible. The pockets must be above the man. Neutral figurative pictogram pose, no sexual activity, no nudity, no extra people.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-477b33d2-bf6c-4c26-a142-a887fddf407b.png"
+    },
+    {
+      "index": 24,
+      "name": "MTF Operator",
+      "subject": "A distinctive tactical containment emblem: an angular protective shield surrounding a triangular containment mark with a circular center and three small inward pointing arrows. Retain shield-and-containment concept, no lettering.",
+      "file": "source/perk-24.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: A distinctive tactical containment emblem: an angular protective shield surrounding a triangular containment mark with a circular center and three small inward pointing arrows. Retain shield-and-containment concept, no lettering.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-aacacc4a-0d7c-4799-a7e8-bf5d373ea9d1.png"
+    },
+    {
+      "index": 25,
+      "name": "Gunner",
+      "subject": "Three substantial linked machine-gun cartridges standing upright in a short connected ammunition belt, clear pointed bullet tips and two belt links crossing their cases. Retain belted cartridges concept.",
+      "file": "source/perk-25.png",
+      "prompt": "Generate one polished monochrome game UI emblem on genuinely transparent background. Square canvas, complete symbol centred with 12% empty margin. White ink with pale gray engraved accents, strong contours matching the first style reference, no outside grunge, border, hexagon, words or watermark. A stylized nontechnical video-game ammunition badge: exactly three upright pointed cartridge silhouettes, connected side-by-side by two horizontal linking bands. Use the second reference ONLY for the composition, with the first reference's engraved white-ink finish. A simple fictional game emblem, not a component/engineering diagram; no labels, dimensions, assembly information, text, firearm or scene.",
+      "reference": "Artwork/v2/source/perk-01.png and Artwork/v1/perk-25.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-0f93f07c-c92a-420e-ad72-5fb8e892ac18.png"
+    },
+    {
+      "index": 26,
+      "name": "Hooded Man",
+      "subject": "An adult male's hooded head with face mostly concealed by the deep hood, narrow shadowed eyes visible, strong hood folds and a dark anonymous face. Retain hooded silhouette concept.",
+      "file": "source/perk-26.png",
+      "prompt": "Use case: logo-brand. Asset type: standalone high-quality tactical RPG perk icon for an existing Tarkov-inspired military menu. Generate ONE icon of the specified subject. Style reference is the supplied sprinting-man emblem ONLY for monochrome engraved/stencil illustration quality, not its subject. Crisp white ink and pale-gray engraving details, strong confident silhouette, carefully controlled cutouts and subtle material detail; professional game art, legible at 60-100 pixels. Keep the existing restrained military style, with distinctly improved anatomy/object accuracy and finish. White/light gray only; no colors. Center the COMPLETE symbol, including all tips, in a square canvas with 12% genuine transparent margin. Genuine transparent background and transparent negative space. No backdrop, floor, cast shadow, border, hexagon, enclosing badge (unless a shield is explicitly the subject), text, numbers, watermark or labels. Exactly one isolated emblem. Crisp clean alpha edges; no detached speckles, splatter, noisy grunge or fuzzy halos outside the subject. Subject: An adult male's hooded head with face mostly concealed by the deep hood, narrow shadowed eyes visible, strong hood folds and a dark anonymous face. Retain hooded silhouette concept.",
+      "reference": "Artwork/v2/source/perk-01.png",
+      "originalGeneratorPath": "C:\\Users\\Kristers\\.codex\\generated_images\\01a227ee-85bf-7062-be73-a4d2e301e876\\exec-87c61bf0-a197-4405-88cd-1f596510b2c0.png"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TraktorPerks.Server/1.0.0": {
+        "runtime": {
+          "TraktorPerks.Server.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TraktorPerks.Server/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

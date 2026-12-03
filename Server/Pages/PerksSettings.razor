@@ -1,0 +1,146 @@
+@page "/traktor-perks"
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Components.Authorization
+@using Microsoft.AspNetCore.Components.Web
+@using TraktorPerks
+@using TraktorPerks.Server
+@attribute [Authorize(Policy = "Administrator")]
+@layout SPTarkov.Server.Web.Layout.BaseMudBlazorLayout
+@inject PerkSettingsStore Store
+@inject AuthenticationStateProvider Authentication
+@inject IAuthorizationService Authorization
+@inject IntegrationCatalog Integration
+
+<PageTitle>Traktor Perks settings</PageTitle>
+<section class="traktor-settings">
+    <header><span>TRAKTOR / SERVER SETTINGS</span><h1>PERK CONFIGURATION</h1>
+        <p>These settings apply to every player connected to this backend.</p></header>
+    @if (message.Length > 0) { <p role="status" class="notice">@message</p> }
+    <nav class="settings-tabs" aria-label="Perk settings tabs">
+        <button type="button" @onclick="() => tab=0" aria-pressed="@(tab==0 ? "true" : "false")">PERKS / PRESTIGE</button>
+        <button type="button" @onclick="() => tab=1" aria-pressed="@(tab==1 ? "true" : "false")">UNTAR CPL WEAPONS</button>
+        <button type="button" @onclick="() => tab=2" aria-pressed="@(tab==2 ? "true" : "false")">RUAF EFREITOR WEAPONS</button>
+    </nav>
+    <form @onsubmit="Save" @onsubmit:preventDefault>
+        @if (tab == 0)
+        {
+        <fieldset><legend>PRESTIGE</legend>
+            <label for="prestige-bonus"><strong>Extra points per PMC level for each prestige</strong>
+                <input id="prestige-bonus" type="number" min="0" max="1000" step="1" required @bind="draft.PrestigePointBonus" /></label>
+            <p>Point budget = PMC level × (1 + prestige level × this bonus) + earned quest bonus points. Default: 1. Set 0 to disable prestige's point increase. At PMC level 20, prestige 2, this draft grants @(20L * (1L + 2L * draft.PrestigePointBonus)) points before quest rewards.</p>
+            <label class="persist"><input type="checkbox" @bind="draft.PersistPerkSlotsOnPrestige" /> Keep unlocked perk slots through prestige</label>
+            <label class="persist"><input type="checkbox" @bind="draft.PersistQuestPerksOnPrestige" /> Keep unlocked quest perks through prestige</label>
+            <p>Each checkbox controls its own unlocks on the next prestige. When unchecked, complete the corresponding quests again. Previously earned quest bonus points remain permanent and cannot be awarded twice.</p>
+        </fieldset>
+        <fieldset><legend>GENERIC PERK CAPS</legend>
+            <p>Maximum total bonus, including the free 1% when equipped. Lowering a cap refunds upgrades above it when a profile next refreshes. Raising a cap does not grant free upgrades.</p>
+            <button type="button" @onclick="ResetCaps">RESET CAP DEFAULTS</button>
+            <div class="caps">
+            @for (int i = 0; i < Rules.GenericCount; i++)
+            {
+                int id = i;
+                <label for="@($"cap-{id}")"><strong>@Rules.Catalog[id].Name</strong><small>@Rules.Catalog[id].Description</small>
+                    <span><input id="@($"cap-{id}")" type="number" min="1" max="@PerkSettings.Limit(id)" step="1" required @bind="draft.Caps[id]" /> %</span>
+                </label>
+            }
+            </div>
+        </fieldset>
+        <fieldset><legend>GENERIC PERK POINT COSTS</legend>
+            <p>Points required for each extra 1% above the free 1% baseline. Costs and prestige point changes apply to existing allocations on their next refresh. If those allocations no longer fit the point budget, all generic upgrades are refunded for redistribution; equipped perks keep their free baseline.</p>
+            <button type="button" @onclick="ResetCosts">RESET COST DEFAULTS</button>
+            <div class="caps">
+            @for (int i = 0; i < Rules.GenericCount; i++)
+            {
+                int id = i;
+                <label for="@($"cost-{id}")"><strong>@Rules.Catalog[id].Name</strong><small>Points per extra 1%</small>
+                    <span><input id="@($"cost-{id}")" type="number" min="1" max="1000" step="1" required @bind="draft.Costs[id]" /> pt</span>
+                </label>
+            }
+            </div>
+        </fieldset>
+        <fieldset><legend>UNIQUE PERK PERCENTAGES</legend>
+            <p>Edit each bonus separately. These values apply whenever its quest perk is equipped. Stim chance changes are relative to the existing chance. Stacked reductions stop at 100%.</p>
+            <button type="button" @onclick="ResetUnique">RESET UNIQUE DEFAULTS</button>
+            <div class="caps">
+            @for (int i = 0; i < UniqueBonuses.Catalog.Length; i++)
+            {
+                int id = i;
+                var bonus = UniqueBonuses.Catalog[id];
+                if (!Integration.PerkVisible((int)bonus.Perk)) { continue; }
+                <label for="@($"unique-{id}")"><strong>@Rules.Catalog[(int)bonus.Perk].Name</strong><small>@bonus.Label</small>
+                    <span><input id="@($"unique-{id}")" type="number" min="0" max="@bonus.Maximum" step="0.01" required @bind="draft.UniquePercent[id]" /> %</span>
+                </label>
+            }
+            </div>
+            <p>Simp changes the pocket layout. Well Fed restores a fixed amount per second for a fixed duration. Neither has a percentage bonus.</p>
+        </fieldset>
+        }
+        else
+        {
+            <WeaponListEditor @key="tab" Draft="draft" Integration="Integration" Nato="@(tab==1)" Notice="ShowNotice" Export="ExportSkills" Exporting="exporting" />
+        }
+        <footer><button type="submit">SAVE SETTINGS</button><button type="button" @onclick="Reload">DISCARD / RELOAD</button>
+            <p>Saved changes are live. Clients refresh within about 15 seconds. No backend restart is needed.</p></footer>
+    </form>
+</section>
+<style>
+    .traktor-settings{max-width:1050px;margin:2rem auto;padding:2rem;background:#151713;color:#d4d1ba;border:1px solid #474a3d;font-family:inherit}
+    .traktor-settings header>span,.traktor-settings legend{color:#b89e63;letter-spacing:.1em;font-size:.85rem}
+    .traktor-settings h1{font-size:2rem;margin:.5rem 0 1rem}.traktor-settings p{line-height:1.55;color:#a8ac9a;font-size:.95rem;margin:.7rem 0 1.3rem}
+    .traktor-settings fieldset{border:1px solid #474a3d;padding:1.4rem;margin:1.5rem 0}.traktor-settings legend{padding:0 .6rem}
+    .traktor-settings .persist{display:flex;align-items:center;gap:.8rem;font-weight:bold}.traktor-settings .persist+.persist{margin-top:1rem}.traktor-settings input[type=checkbox]{width:1.2rem;height:1.2rem;accent-color:#b89e63}
+    .traktor-settings .caps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+    .traktor-settings .caps label{display:grid;grid-template-columns:1fr auto;gap:.4rem;padding:1rem;background:#0e100e;border:1px solid #33362b}
+    .traktor-settings strong{grid-column:1}.traktor-settings small{grid-column:1;color:#969b86;line-height:1.4}.traktor-settings .caps label>span{grid-column:2;grid-row:1/3;align-self:center;white-space:nowrap}
+    .traktor-settings input[type=number]{background:#252820;color:#eee8cf;border:1px solid #7d8270;width:5.5rem;padding:.6rem;font:inherit}
+    .traktor-settings button{padding:.8rem 1.2rem;border:1px solid #b89e63;background:#b89e63;color:#151713;font-weight:bold;cursor:pointer;margin:0 .8rem .8rem 0}.traktor-settings button[type=button]{color:#d4d1ba;background:transparent}
+    .traktor-settings .notice{padding:1rem;border-left:3px solid #b89e63;background:#292b24;color:#eee8cf}
+    .traktor-settings .settings-tabs{display:flex;flex-wrap:wrap;margin-top:1.5rem}.traktor-settings .settings-tabs button[aria-pressed=true]{background:#b89e63;color:#151713}
+    .traktor-settings .weapon-tools{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}.traktor-settings input[type=search]{flex:1;min-width:220px;background:#252820;border:1px solid #7d8270;padding:.8rem;color:#eee8cf}
+    .traktor-settings select{background:#252820;border:1px solid #7d8270;padding:.8rem;color:#eee8cf}.traktor-settings .weapon-source{padding:1rem;background:#0e100e;border:1px solid #33362b}.traktor-settings button:disabled{opacity:.4;cursor:default}
+    .traktor-settings .weapon-list{max-height:520px;overflow:auto;border:1px solid #474a3d}.traktor-settings .weapon-list>label{display:flex;gap:1rem;align-items:center;padding:1rem;border-bottom:1px solid #33362b}.traktor-settings .weapon-list small{display:block;color:#969b86;margin-top:.4rem}.traktor-settings .weapon-list em{margin-left:auto;color:#b89e63;font-size:.75rem}
+</style>
+
+@code {
+    private PerkSettings draft = new();
+    private int revision;
+    private string message = "";
+    private int tab;
+    private bool exporting;
+    protected override void OnInitialized() => Load();
+    private void Load() { var snapshot = Store.Read(); draft = snapshot.Settings; revision = snapshot.Revision; }
+    private void Reload() { Load(); message = "Current server settings loaded."; }
+    private void ResetCaps() { draft.Caps = new PerkSettings().Caps; message = "Default caps restored in this draft. Save settings to apply them."; }
+    private void ResetCosts() { draft.Costs = new PerkSettings().Costs; message = "Default point costs restored in this draft. Save settings to apply them."; }
+    private void ResetUnique() { draft.UniquePercent = UniqueBonuses.Defaults(); message = "Default unique percentages restored in this draft. Save settings to apply them."; }
+    private void ShowNotice(string text) => message=text;
+    private async Task ExportSkills(SkillsExportRequest request)
+    {
+        if (exporting) return;
+        exporting=true;
+        try
+        {
+            var state=await Authentication.GetAuthenticationStateAsync();
+            if (!(await Authorization.AuthorizeAsync(state.User,"Administrator")).Succeeded)
+            { message="Administrator sign-in is required to export to Skills Extended."; return; }
+            var selected=draft.Copy();
+            var result=await Integration.ExportSkillsAsync(selected,request.Nato,request.Overwrite);
+            message=result.Message;
+        }
+        catch (Exception error) { message=error.Message; }
+        finally { exporting=false; }
+    }
+    private async Task Save()
+    {
+        var state = await Authentication.GetAuthenticationStateAsync();
+        if (!(await Authorization.AuthorizeAsync(state.User, "Administrator")).Succeeded)
+        { message = "Administrator sign-in is required to save server settings."; return; }
+        try
+        {
+            var snapshot = Store.Save(draft, revision);
+            draft = snapshot.Settings; revision = snapshot.Revision;
+            message = "Settings saved. Caps, point costs, prestige point bonuses and unique bonuses apply on the next player refresh. Unlock persistence choices apply to the next prestige.";
+        }
+        catch (Exception error) { message = error.Message; }
+    }
+}

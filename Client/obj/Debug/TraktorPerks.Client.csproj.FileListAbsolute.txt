@@ -1,0 +1,220 @@
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\TraktorPerks.Client.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\TraktorPerks.Client.pdb
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\0Harmony.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\AnimationSystem.Types.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Assembly-CSharp-firstpass.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Assembly-CSharp.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\BepInEx.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\bsg.console.core.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Comfort.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Comfort.Unity.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\DissonanceVoip.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\ItemComponent.Types.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Mono.Cecil.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Newtonsoft.Json.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\NLog.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Sirenix.Serialization.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\spt-core.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\spt-reflection.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.Postprocessing.Runtime.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.TextMeshPro.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.AnimationModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.AssetBundleModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.CoreModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.IMGUIModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.InputLegacyModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.PhysicsModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.TerrainModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.TerrainPhysicsModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.TextCoreTextEngineModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.TextRenderingModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.UIModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\MonoMod.Utils.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\MonoMod.RuntimeDetour.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.AIModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\websocket-sharp.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.AudioModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\JBooth.MicroSplat.Core.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\DOTween.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.ParticleSystemModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Sirenix.OdinInspector.Attributes.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.Collections.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\uLipSync.Runtime.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.Timeline.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.DirectorModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.Mathematics.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.ProBuilder.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.ScriptableBuildPipeline.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\FilesChecker.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.VideoModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Cinemachine.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\com.nvidia.reflex.Runtime.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.VehiclesModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Meta.XR.Audio.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\kcp.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\CommonExtensions.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.StreamingModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.ClothModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.Burst.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\ItemTemplate.Types.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.AI.Navigation.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\DOTween.Modules.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.VRModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.ScreenCaptureModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.WindModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Sirenix.Utilities.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.UnityWebRequestTextureModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.UnityWebRequestAssetBundleModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\LibraryLoaderUtility.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Sirenix.Serialization.Config.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.DSPGraphModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.UnityCurlModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.ContentLoadModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.PropertiesModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.TLSModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.AndroidJNIModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.AccessibilityModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.UnityConnectModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.UnityAnalyticsModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.UnityAnalyticsCommonModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.PerformanceReportingModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.ClusterInputModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.ClusterRendererModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.CrashReportingModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.VFXModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.SubsystemsModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.LocalizationModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.UnityWebRequestAudioModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.UnityWebRequestWWWModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.NVIDIAModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.VirtualTexturingModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.GameCenterModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.SpriteMaskModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.XRModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.ARModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\UnityEngine.InputModule.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.Collections.LowLevel.ILSupport.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.ProBuilder.Poly2Tri.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.ProBuilder.KdTree.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\where-allocations.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\Unity.Burst.Unsafe.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\0Harmony.xml
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\BepInEx.xml
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\MonoMod.Utils.xml
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\bin\Release\MonoMod.RuntimeDetour.xml
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\obj\Debug\TraktorPerks.Client.csproj.AssemblyReference.cache
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\obj\Debug\TraktorPerks.Client.csproj.CoreCompileInputs.cache
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\obj\Debug\TraktorP.A478504B.Up2Date
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\obj\Debug\TraktorPerks.Client.dll
+C:\Users\Kristers\Downloads\Tarky-Menu-main\WintersPerks\Client\obj\Debug\TraktorPerks.Client.pdb
+C:\Projects\Traktor Perks\Client\bin\Release\TraktorPerks.Client.dll
+C:\Projects\Traktor Perks\Client\bin\Release\TraktorPerks.Client.pdb
+C:\Projects\Traktor Perks\Client\bin\Release\0Harmony.dll
+C:\Projects\Traktor Perks\Client\bin\Release\AnimationSystem.Types.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Assembly-CSharp-firstpass.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Assembly-CSharp.dll
+C:\Projects\Traktor Perks\Client\bin\Release\BepInEx.dll
+C:\Projects\Traktor Perks\Client\bin\Release\bsg.console.core.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Comfort.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Comfort.Unity.dll
+C:\Projects\Traktor Perks\Client\bin\Release\ItemComponent.Types.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Mono.Cecil.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Newtonsoft.Json.dll
+C:\Projects\Traktor Perks\Client\bin\Release\NLog.dll
+C:\Projects\Traktor Perks\Client\bin\Release\spt-core.dll
+C:\Projects\Traktor Perks\Client\bin\Release\spt-reflection.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.Postprocessing.Runtime.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.TextMeshPro.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.AnimationModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.AssetBundleModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.CoreModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.IMGUIModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.InputLegacyModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.PhysicsModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.TerrainModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.TerrainPhysicsModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.TextCoreTextEngineModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.TextRenderingModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.UIModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\MonoMod.Utils.dll
+C:\Projects\Traktor Perks\Client\bin\Release\MonoMod.RuntimeDetour.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.AIModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\websocket-sharp.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.AudioModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\JBooth.MicroSplat.Core.dll
+C:\Projects\Traktor Perks\Client\bin\Release\DOTween.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.ParticleSystemModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Sirenix.OdinInspector.Attributes.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.Collections.dll
+C:\Projects\Traktor Perks\Client\bin\Release\uLipSync.Runtime.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.Timeline.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.DirectorModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.Mathematics.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.ProBuilder.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.ScriptableBuildPipeline.dll
+C:\Projects\Traktor Perks\Client\bin\Release\FilesChecker.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.VideoModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Cinemachine.dll
+C:\Projects\Traktor Perks\Client\bin\Release\com.nvidia.reflex.Runtime.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.VehiclesModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Meta.XR.Audio.dll
+C:\Projects\Traktor Perks\Client\bin\Release\kcp.dll
+C:\Projects\Traktor Perks\Client\bin\Release\CommonExtensions.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.StreamingModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.ClothModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.Burst.dll
+C:\Projects\Traktor Perks\Client\bin\Release\ItemTemplate.Types.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.AI.Navigation.dll
+C:\Projects\Traktor Perks\Client\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+C:\Projects\Traktor Perks\Client\bin\Release\DOTween.Modules.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.VRModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.ScreenCaptureModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.WindModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Sirenix.Utilities.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.UnityWebRequestTextureModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.UnityWebRequestAssetBundleModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\LibraryLoaderUtility.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Sirenix.Serialization.Config.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.DSPGraphModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.UnityCurlModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.ContentLoadModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.PropertiesModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.TLSModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.AndroidJNIModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.AccessibilityModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.UnityConnectModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.UnityAnalyticsModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.UnityAnalyticsCommonModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.PerformanceReportingModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.ClusterInputModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.ClusterRendererModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.CrashReportingModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.VFXModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.SubsystemsModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.LocalizationModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.UnityWebRequestAudioModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.UnityWebRequestWWWModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.NVIDIAModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.VirtualTexturingModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.GameCenterModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.SpriteMaskModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.XRModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.ARModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\UnityEngine.InputModule.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.Collections.LowLevel.ILSupport.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.ProBuilder.Poly2Tri.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.ProBuilder.KdTree.dll
+C:\Projects\Traktor Perks\Client\bin\Release\where-allocations.dll
+C:\Projects\Traktor Perks\Client\bin\Release\Unity.Burst.Unsafe.dll
+C:\Projects\Traktor Perks\Client\bin\Release\0Harmony.xml
+C:\Projects\Traktor Perks\Client\bin\Release\BepInEx.xml
+C:\Projects\Traktor Perks\Client\bin\Release\MonoMod.Utils.xml
+C:\Projects\Traktor Perks\Client\bin\Release\MonoMod.RuntimeDetour.xml
+C:\Projects\Traktor Perks\Client\obj\Debug\TraktorPerks.Client.csproj.AssemblyReference.cache
+C:\Projects\Traktor Perks\Client\obj\Debug\TraktorPerks.Client.csproj.CoreCompileInputs.cache
+C:\Projects\Traktor Perks\Client\obj\Debug\TraktorP.A478504B.Up2Date
+C:\Projects\Traktor Perks\Client\obj\Debug\TraktorPerks.Client.dll
+C:\Projects\Traktor Perks\Client\obj\Debug\TraktorPerks.Client.pdb
