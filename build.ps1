@@ -14,9 +14,7 @@ try {
     Copy-Item -LiteralPath Server/bin/Release/net10.0/TraktorPerks.Server.dll -Destination dist/SPT_Runtime/user/mods/TraktorPerks/
     Copy-Item -LiteralPath README.md -Destination dist/
     Copy-Item -LiteralPath Server/config.json -Destination dist/SPT_Runtime/user/mods/TraktorPerks/config.json
-    New-Item -ItemType Directory -Force -Path dist/Preview | Out-Null
-    Copy-Item -LiteralPath Preview/PerkMenu-Preview.png,Preview/Perk-Emblems.png -Destination dist/Preview/
-    Compress-Archive -Path dist/BepInEx,dist/SPT_Runtime,dist/README.md,dist/Preview -DestinationPath TraktorPerks-1.0.0.zip -Force
+    Compress-Archive -Path dist/BepInEx,dist/SPT_Runtime,dist/README.md -DestinationPath TraktorPerks-1.0.0.zip -Force
     Write-Output 'Built and packaged TraktorPerks/dist and TraktorPerks-1.0.0.zip.'
 } finally { Pop-Location }
 
