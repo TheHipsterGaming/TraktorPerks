@@ -372,4 +372,4 @@ Then stop all instances and remove the Traktor Perks DLLs. Keep a backup of your
 
 Hooded Man affects sounds whose PMC owner can be identified. Detached door/object impacts, later explosions, and new sound emitters from other mods can fall outside that coverage. Damage reduction does not prevent scripted death or resurrect the PMC.
 
-For a bug report please use the issue section either in GitHun or SPT forge.
+For bug reports please use the issue section either in GitHub or SPT forge.
