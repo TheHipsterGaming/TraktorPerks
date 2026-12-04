@@ -13,7 +13,7 @@ using UnityEngine;
 
 namespace TraktorPerks.Client
 {
-    [BepInPlugin("com.traktor.perks.client", "Traktor Perks", "1.0.0")]
+    [BepInPlugin(ModIdentity.Guid, "Traktor Perks", "1.0.0")]
     [BepInDependency("com.fika.core", BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency("com.cj.skillsextended", BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency("me.sol.sain", BepInDependency.DependencyFlags.SoftDependency)]
@@ -70,8 +70,17 @@ namespace TraktorPerks.Client
         private void Awake()
         {
             Instance = this;
+            try
+            {
+                if (ClientConfigMigration.CopyLegacy(Config.ConfigFilePath))
+                {
+                    Config.Reload();
+                    Logger.LogInfo("Existing Traktor Perks client settings migrated to " + ModIdentity.Guid + ".cfg.");
+                }
+            }
+            catch (Exception error) { Logger.LogWarning("Could not migrate the previous client config: " + error.Message); }
             key = Config.Bind("UI", "Open Perks", new KeyboardShortcut(KeyCode.F11));
-            harmony = new Harmony("com.traktor.perks.client");
+            harmony = new Harmony(ModIdentity.Guid);
             harmony.PatchAll(typeof(Plugin).Assembly);
             SainHearing.Install(harmony);
             var fika = AccessTools.TypeByName("Fika.Core.Main.Utils.FikaBackendUtils");

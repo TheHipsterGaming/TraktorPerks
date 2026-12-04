@@ -44,7 +44,7 @@ public sealed class LifecycleHooks(PocketProfileCoordinator coordinator) : IOnLo
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
         PerkStorage.MigrateAll(AppContext.BaseDirectory,cancellationToken);
-        coordinator.Install(new Harmony("com.traktor.perks.server"));
+        coordinator.Install(new Harmony(ModIdentity.Guid));
         return Task.CompletedTask;
     }
 }

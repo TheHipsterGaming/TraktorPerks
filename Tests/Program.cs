@@ -103,6 +103,7 @@ internal static class Program
         Near(Modifiers.Chance(.95f, true, 1), 1f, "Probability capped at one");
         Near(Modifiers.StimDuration(100, true, 1, 1), 120, "Positive duration bonuses add");
         Near(Modifiers.StimDuration(100, false, 1, 1), 100, "Negative durations unchanged");
+        checks += ModIdentityChecks.Run();
         ServerChecks();
         checks += StorageChecks.Run();
         checks += SettingsChecks.Run();

@@ -14,7 +14,7 @@ namespace TraktorPerks.Server;
 
 public sealed class Metadata : IModMetadata, IModBlazorMetadata
 {
-    public string ModGuid { get; init; } = "com.traktor.perks.server";
+    public string ModGuid { get; init; } = ModIdentity.Guid;
     public string Name { get; init; } = "Traktor Perks"; public string Author { get; init; } = "Traktor";
     public List<string>? Contributors { get; init; } = [];
     public SemanticVersioning.Version Version { get; init; } = new("1.0.0");

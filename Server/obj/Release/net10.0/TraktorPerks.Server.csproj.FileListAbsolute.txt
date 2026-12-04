@@ -43,3 +43,36 @@ C:\Projects\Traktor Perks\Server\obj\Release\net10.0\staticwebassets\msbuild.bui
 C:\Projects\Traktor Perks\Server\obj\Release\net10.0\staticwebassets\msbuild.buildTransitive.TraktorPerks.Server.props
 C:\Projects\Traktor Perks\Server\obj\Release\net10.0\staticwebassets.pack.json
 C:\Projects\Traktor Perks\Server\bin\Release\net10.0\WeaponDefaults.json
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\EmbeddedAttribute.cs
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\ValidatableTypeAttribute.cs
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\TraktorPerks.Server.csproj.AssemblyReference.cache
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\rpswa.dswa.cache.json
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\TraktorPerks.Server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\TraktorPerks.Server.AssemblyInfoInputs.cache
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\TraktorPerks.Server.AssemblyInfo.cs
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\TraktorPerks.Server.csproj.CoreCompileInputs.cache
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\TraktorPerks.Server.dll
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\refint\TraktorPerks.Server.dll
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\TraktorPerks.Server.pdb
+C:\Projects\TraktorPerks\Server\bin\Release\net10.0\config.json
+C:\Projects\TraktorPerks\Server\bin\Release\net10.0\WeaponDefaults.json
+C:\Projects\TraktorPerks\Server\bin\Release\net10.0\TraktorPerks.Server.staticwebassets.endpoints.json
+C:\Projects\TraktorPerks\Server\bin\Release\net10.0\TraktorPerks.Server.deps.json
+C:\Projects\TraktorPerks\Server\bin\Release\net10.0\TraktorPerks.Server.dll
+C:\Projects\TraktorPerks\Server\bin\Release\net10.0\TraktorPerks.Server.pdb
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\rjimswa.dswa.cache.json
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\rjsmrazor.dswa.cache.json
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\rjsmcshtml.dswa.cache.json
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\scopedcss\bundle\TraktorPerks.Server.styles.css
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets.build.json
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets.build.json.cache
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets.development.json
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets.build.endpoints.json
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\swae.build.ex.cache
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets\msbuild.TraktorPerks.Server.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets\msbuild.TraktorPerks.Server.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets\msbuild.build.TraktorPerks.Server.props
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets\msbuild.buildMultiTargeting.TraktorPerks.Server.props
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets\msbuild.buildTransitive.TraktorPerks.Server.props
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\staticwebassets.pack.json
+C:\Projects\TraktorPerks\Server\obj\Release\net10.0\ref\TraktorPerks.Server.dll

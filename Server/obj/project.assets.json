@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Projects\\Traktor Perks\\Server\\TraktorPerks.Server.csproj",
+      "projectUniqueName": "C:\\Projects\\TraktorPerks\\Server\\TraktorPerks.Server.csproj",
       "projectName": "TraktorPerks.Server",
-      "projectPath": "C:\\Projects\\Traktor Perks\\Server\\TraktorPerks.Server.csproj",
+      "projectPath": "C:\\Projects\\TraktorPerks\\Server\\TraktorPerks.Server.csproj",
       "packagesPath": "C:\\Users\\Kristers\\.nuget\\packages\\",
-      "outputPath": "C:\\Projects\\Traktor Perks\\Server\\obj\\",
+      "outputPath": "C:\\Projects\\TraktorPerks\\Server\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
