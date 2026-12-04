@@ -2,7 +2,7 @@
 
 A configurable PMC perk system for **SPT 4.1.x**, with client and server components, **Fika co-op**, and **headless host support**.
 
-Build your PMC around damage resistance, recovery, weapon handling, and skill progression. Choose from **27 perks**, start with **one slot**, and unlock up to **seven slots** through quests. Earn upgrade points from your PMC level, prestige, and completed quests, then redistribute them to suit your loadout.
+Build your PMC up to new hights. Choose from **27 perks** and unlock up to **seven slots** through difficult quests. Earn upgrade points from your PMC level, prestige, and completed quests, then redistribute them to suit your loadout.
 
 **Current release: 1.0.0**
 
@@ -23,30 +23,27 @@ Build your PMC around damage resistance, recovery, weapon handling, and skill pr
 - [Perks](#perks)
 - [Server configuration](#server-configuration)
 - [Skills Extended list transfers](#skills-extended-list-transfers)
-- [Explicit weapon assignments](#explicit-weapon-assignments)
 - [Optional mod integrations](#optional-mod-integrations)
 - [Updating and uninstalling](#updating-and-uninstalling)
 - [Troubleshooting and limitations](#troubleshooting-and-limitations)
-- [Building from source](#building-from-source)
 
 ## Quick start
 
 1. Download **`TraktorPerks-1.0.0.zip`** from the project's releases.
-2. With the backend and game closed, copy **`BepInEx`** into each human client's game folder. Copy it into the headless game folder too, if used.
-3. Copy **`user`** into the backend folder containing **`SPT.Server.exe`**, normally **`SPT_Runtime`**.
-4. Start the backend, then the game clients. Press **F11**, equip a perk, and click **Save loadout**.
+2. Install **`BepInEx`** into your root folder.
+3. Copy **`SPT_Runtime`** into your root folder. You can then start the server. 
+4. In Game. Press **F11**, equip a perk and click **Save loadout**.
 
-Use the same release on the backend, all human clients, and any headless host. For full paths, see [Installation](#installation). For an existing installation, see [Updating](#updating) before replacing files.
+For FIKA and Headless support, see [Installation](#installation). For an existing installation, see [Updating](#updating) before replacing files.
 
 ## Features
 
 - **Up to seven perk slots**, displayed as hexagons around the loadout ring.
 - **Drag-and-drop loadouts** with swapping, right-click removal, search, and separate generic/quest perk catalogs.
-- **Read-only raid overview** on the assigned menu key: active perks on the left and combined bonuses on the right, with overlapping effects added together.
+- **Raid overview**: active perks on the left and combined bonuses on the right, with overlapping effects added together.
 - **14 generic perks** with configurable caps and point costs per percentage point.
 - **13 quest perks**, subject to their quests and optional content mods being available.
 - **Level and prestige progression**, with a configurable point bonus per prestige and permanent quest bonus points.
-- **Free point redistribution** without an in-game currency cost.
 - **Separate prestige settings** for retaining unlocked slots and retaining quest perks.
 - **Built-in Mod Pages configuration**, including resets for generic caps, point costs and unique perk percentages.
 - **21 configurable unique-perk percentages**, with separate controls for individual bonuses.
@@ -55,20 +52,17 @@ Use the same release on the backend, all human clients, and any headless host. F
 - **Server-validated loadouts** and per-profile progression saves.
 - **Fika headless support** for effects that must be applied by the raid host.
 
-The loadout editor is available in the **main menu and hideout** and closes when a raid loads. During a living PMC raid, the assigned key opens a **read-only active-perk overview**. Loadout editing and saving remain unavailable in raid. Scavs and headless hosts do not display the raid overview.
+The loadout editor is available in the **main menu and hideout** and closes when a raid loads. During a PMC raid, the assigned key opens a **active-perk overview**. Scavs do not gain access to any of the perks. 
 
 ## Requirements and dependencies
 
-Use the release built for your SPT version. The current project targets **SPT 4.1.x**; it is not intended for SPT 4.0 or the live Escape from Tarkov client.
+Use the release built for your SPT version. The current project targets **SPT 4.1.x**; it is not intended for SPT 4.0 or the live Escape from Tarkov.
 
 ### Required
 
 | Component | Requirement |
 | --- | --- |
-| SPT | A compatible SPT 4.1 installation, including its normal BepInEx/client components |
-| Traktor Perks server component | Installed on the SPT backend, including for solo play |
-| Traktor Perks client component | Installed on every human game client using the mod |
-| Headless companion | Install the same client DLL on the Fika headless game instance when using a headless host |
+| SPT | A compatible SPT 4.1 installation |
 
 **Traktor Perks is standalone.** No separate Mod Pages plugin is needed.
 
@@ -76,24 +70,23 @@ Use the release built for your SPT version. The current project targets **SPT 4.
 
 | Mod | What it enables |
 | --- | --- |
-| Fika | Co-op and headless hosting. Use compatible Fika client/server versions for your SPT release. |
+| Fika | Co-op and headless hosting. Made and tested on Fika 2.4.6 |
 | Skills Extended | Imports or exports its NATO and Eastern weapon lists, with separate Add and Override modes. Exports use its save API. Built-in automatic detection and manual Traktor lists work without it. |
-| WTT Content Backport / WTT Armory | Automatic detection of registered weapons from each pack, with separate NATO and Eastern grouping |
-| Lotus | The Quiet Days In Norvinsk slot milestone and the Simp perk |
-| Aishi | The ISB Elite Agent slot milestone, availability of the Aishi-dependent MTF perk, and automatic UNTAR eligibility for Aishi weapons, with the explicit RUAF exceptions listed below |
+| WTT Content Backport / WTT Armory | Automatic detection of registered weapons from each pack. |
+| Lotus | Perk Slot and Unique Perk |
+| Aishi | Perk Slot and Unique Perk |
 | BepInEx ConfigurationManager | Optional F12 interface for changing the menu key; F11 works without it |
-| Additional quest content | Required wherever it supplies a listed unlock quest. MTF Operator also needs the quest content providing **[CONTAINMENT BREACH] Targeting Leadership**. |
-| SAIN | Integration with its AI hearing API where supported; SAIN is not required for the perk system |
+| SAIN | One unique perk works to lower footstep sounds, tested and works with SAIN 4.5.1|
 
 Install optional mods according to their own instructions, including their dependencies. Having a mod installed does not automatically complete its quests.
 
 ## Installation
 
-Download **`TraktorPerks-1.0.0.zip`**, rather than GitHub's **Code > Download ZIP** source archive. Close the backend, game clients, and headless instance before copying the files.
+Download **`TraktorPerks-1.0.0.zip`**
 
 ### 1. Install the client component
 
-Copy the release archive's **`BepInEx` folder** into each human player's game folder—the folder containing `EscapeFromTarkov.exe`.
+Copy the release archive's **`BepInEx` folder** into each player's game folder—the folder containing `EscapeFromTarkov.exe`.
 
 The resulting DLL path should be:
 
@@ -105,49 +98,14 @@ If you use a **Fika headless host**, copy the same `BepInEx` folder into that ho
 
 ### 2. Install the server component
 
-Copy the release archive's **`user` folder** into the backend folder containing `SPT.Server.exe`. In a standard SPT 4.1 layout, this is **`SPT_Runtime`**.
+Copy the release archive's **`SPT_Runtime` folder** into the server folder.
 
-The resulting server files should be:
+For Fika headless client intall both components on it.
 
-```text
-<backend folder>/user/mods/TraktorPerks/
-├── TraktorPerks.Server.dll
-└── config.json                 # installation defaults
-```
+### 3. Enjoy the mod.
 
-Do not place the archive's `user` folder in the game root when your backend is inside `SPT_Runtime`.
 
-For a combined game/backend installation, the layout is typically:
-
-```text
-<game folder>/
-├── EscapeFromTarkov.exe
-├── BepInEx/
-│   └── plugins/TraktorPerks/TraktorPerks.Client.dll
-└── SPT_Runtime/
-    ├── SPT.Server.exe
-    └── user/mods/TraktorPerks/
-        ├── TraktorPerks.Server.dll
-        └── config.json
-```
-
-For a remote backend, install the server files on that machine. Each human client and headless game instance still needs the client DLL.
-
-### 3. Start the mod
-
-1. Start the backend first.
-2. Launch the human clients and headless instance, if used.
-3. Load your PMC profile and press **F11** outside a raid.
-
-Use matching **1.0.0** server, client, and headless files. For an existing installation, follow [Updating](#updating) to preserve your settings and progression. Existing key bindings are retained; updating does not replace a previously saved F6 or custom binding with F11.
-
-After startup, live settings and progression are stored separately from the replaceable mod files:
-
-```text
-<backend folder>/user/TraktorPerks/
-├── config.json                 # active server settings
-└── data/                       # per-profile progression and recovery journals
-```
+Use matching **1.0.0** server, client, and headless files. For an existing installation, follow [Updating](#updating) to preserve your settings and progression. Existing key bindings are retained.
 
 ## Getting started
 
@@ -172,19 +130,15 @@ Unequipping a generic perk does **not** automatically refund its allocated point
 | **Refund points** | Clear generic allocations in the draft; save to apply the refund |
 | **Save loadout** | Apply the edited loadout outside raid |
 
-With BepInEx ConfigurationManager installed, change the opening key under **F12 > Traktor Perks > UI > Open Perks**. Otherwise, close the game and edit the **UI / Open Perks** entry in `BepInEx/config/com.traktor.perks.client.cfg` after the plugin's first launch.
 
 ### Viewing active perks in raid
 
-Press the assigned menu key (**F11** by default) while alive in a PMC raid to toggle the active-perk overview. The left panel lists the perks currently providing effects from your saved loadout. The right panel combines matching bonuses: for example, 35% generic damage reduction plus 5% from MTF Operator displays **40% incoming damage reduction**. Reductions stop at 100%, matching the gameplay modifiers.
+Press the assigned menu key (**F11** by default) while alive in a raid to toggle the active-perk overview. The left panel lists the perks currently providing effects from your saved loadout. The right panel combines matching bonuses: for example, 35% generic damage reduction plus 5% from MTF Operator displays **40% incoming damage reduction**. Reductions stop at 100%, matching the gameplay modifiers.
 
-Reload speed, ergonomics, recoil and weapon-wear totals follow your **held firearm**. Only matching UNTAR, RUAF and LMG bonuses are included; a weapon in both national lists receives both equipped bonuses. Switching weapons refreshes the display within approximately a quarter second. Without a firearm, those weapon totals are omitted while the equipped perks remain listed.
+Reload speed, ergonomics, recoil and weapon-wear totals follow your **held firearm**.
 
 Stim chance changes are labeled relative to the existing chance. Health regeneration is labeled as maximum HP per minute. Well Fed shows its separate energy/hydration timers when triggered, or its activation condition while waiting. The overview includes Traktor Perks bonuses; native skills, equipment and other mods are not included in its totals.
 
-The raid overview has no editing, saving, dragging or refund controls. It does not unlock the cursor or intercept gameplay input, and **the raid continues while it is visible**. Press the assigned key again or Escape to close it. It also closes on death, raid exit, or loss of application focus. If the cached profile expires without a successful refresh, inactive effects disappear from the overview.
-
-For **UNTAR CPL** and **RUAF Efreitor**, configure eligible weapons in the server's Mod Pages weapon tabs. Automatic mode detects supported weapons independently of Skills Extended and merges its list when available. You can also edit lists manually or use the Skills Extended transfer buttons. Explicitly saved empty lists stay empty apart from required Aishi UNTAR eligibility.
 
 ## Progression
 
@@ -194,16 +148,16 @@ You start with **one slot**. Each of these turned-in quests unlocks one addition
 
 | Quest | Content requirement |
 | --- | --- |
-| The Punisher - Part 6 | Base quest content |
-| Collector | Base quest content |
+| The Punisher - Part 6 | Base Game |
+| Collector | Base Game |
 | Quiet Days In Norvinsk | Lotus |
-| Crisis | Base quest content |
+| Crisis | Base Game |
 | ISB Elite Agent | Aishi |
-| Trouble in the Big City | Base quest content |
+| Trouble in the Big City | Base Game |
 
 Quests must be **completed and turned in**. Starting a quest or completing its objectives without turning it in is insufficient.
 
-Without Lotus or Aishi, the corresponding milestone cannot grant a slot. Its unavailable position displays an **X** with an instruction to install the missing mod. The other milestones remain usable.
+Without Lotus or Aishi, the corresponding milestone cannot grant a slot.
 
 ### Perk points
 
@@ -252,7 +206,6 @@ All values below are **defaults**. Server settings can change generic caps, poin
 
 Caps include the free baseline. **+200% XP means 3× XP**, before any additional changes from other mods. XP perks affect earned action experience, not profile loading or direct assignments of absolute XP totals.
 
-Healing does not restore destroyed body parts or remove bleeding. Carry capacity changes weight thresholds rather than item weights. Medkit speed does not extend to surgery or food/drink use.
 
 ### Quest perks
 
@@ -280,7 +233,7 @@ Simp and Well Fed have no percentage bonuses, so their pocket layout and fixed r
 
 ## Server configuration
 
-Open the SPT backend web panel, sign in as an **administrator**, then select **Mod Pages > Traktor Perks**. The page route is `/traktor-perks`.
+Optionally you can configure settigs in the webui at: 127.0.0.1:6969/traktor-perks / server_ip:port/traktor-perks
 
 ### Perks / Prestige
 
@@ -307,23 +260,6 @@ Automatic mode works without Skills Extended and detects four sources: **Base Ga
 
 Detection uses built-in SPT 4.1 proficiency defaults, actual weapon identities and clone relationships from loaded content. Western and Eastern weapons are classified separately; the clone donor does not override a recognized weapon identity. Only registered weapon templates are selected. Attachments are excluded even when their mod used a firearm as a cloning donor. Unclassified templates remain available for manual selection. Aishi's general rule makes its registered custom weapons and preset-root templates eligible for UNTAR, except templates with an explicit RUAF-only assignment.
 
-### Explicit weapon assignments
-
-Some templates have explicit perk-group assignments independent of manufacturer. These take priority over automatic classification, imported Skills Extended group labels and general Aishi eligibility. The opposite weapon tab marks them **UNTAR ONLY** or **RUAF ONLY** and prevents selection there. These are eligibility assignments; a perk still needs to be unlocked and equipped to provide its bonus.
-
-<details>
-<summary>View the five UNTAR-only and seven RUAF-only template IDs</summary>
-
-| Group | Explicitly assigned template IDs |
-| --- | --- |
-| UNTAR | `676bf44c5539167c3603e869`, `67748ec2e6a045dc97e2f978`, `6661012d16fbd2fb75408f87`, `602a9740da11d6478d5a06dc`, `62e14904c2699c0ec93adc47` |
-| RUAF | `5bfea6e90db834001b7347f3`, `628b9c37a733087d0d7fe84b`, `628b5638ad252a16da6dd245`, `628a60ae6b1d481ff772e9c8`, `65fb023261d5829b2d090755`, `661ceb1b9311543c7104149b`, `661cec09b2c6356b4d0c7a36` |
-
-</details>
-
-Existing manual selections for these templates move to the correct group when settings load, and the next **Save settings** persists the corrected lists. Automatic mode stays automatic; this does not force all corrected weapons into intentionally empty manual lists. Import Add and Import Override also correct these entries when an older Skills Extended config lists them in the opposite group. Export Override can write the corrected effective selection back to Skills Extended; Export Add continues to preserve existing external entries.
-
-A missing weapon-list setting (`null`) enables automatic mode and, if available, merges the active Skills Extended list. An explicit list preserves manual choices; an explicit empty list disables that perk's manual weapon eligibility, apart from forced Aishi UNTAR eligibility. If an older configuration saved an empty list, click **Use automatic detection**, then **Save settings**, in each weapon tab. An unavailable Skills Extended API reports a warning while built-in detection remains active.
 
 ### Skills Extended list transfers
 
@@ -386,9 +322,9 @@ If an update deleted the old perk data while the profile still has recognized ex
 
 ### Fika and headless hosting
 
-Each human client applies its own perks. The headless companion handles host-side effects such as armor wear and other players' sound effects. Its dummy player receives no perks and opens no menu.
+Each client applies its own perks. The headless companion handles host-side effects such as armor wear and other players' sound effects. Its dummy player receives no perks and opens no menu.
 
-Keep the backend, human clients, and headless installation on matching releases. Weapon catalogs and mod-source discovery are cached; runtime weapon eligibility uses cached template-ID sets rather than per-frame item scans.
+Keep the backend, clients, and headless installation on matching releases. Weapon catalogs and mod-source discovery are cached; runtime weapon eligibility uses cached template-ID sets rather than per-frame item scans.
 
 ## Updating and uninstalling
 
@@ -436,25 +372,4 @@ Then stop all instances and remove the Traktor Perks DLLs. Keep a backup of your
 
 Hooded Man affects sounds whose PMC owner can be identified. Detached door/object impacts, later explosions, and new sound emitters from other mods can fall outside that coverage. Damage reduction does not prevent scripted death or resurrect the PMC.
 
-The **1.0.0** build passed **721 automated checks**, covering progression, configuration, permissions, pocket recovery, weapon assignments, list transfers, native hook compatibility, and synthetic Fika lifecycle cases. Additional installed-content verification checked all twelve explicit weapon assignments. Skills Extended's add/override save API was verified with temporary config copies. These checks do not replace live multiplayer testing across different mod combinations.
-
-For a bug report, include your SPT/Fika/Traktor Perks versions, whether a headless host is involved, reproduction steps, and the relevant client/server log errors. Client logs are normally available at `BepInEx/LogOutput.log`.
-
-## Building from source
-
-The client targets **.NET Framework 4.7.2** and the server targets **.NET 10** with SPT's built-in Blazor integration.
-
-1. Install the .NET 10 SDK and the build/reference assemblies needed for the client target.
-2. Point project `HintPath` references at your compatible SPT installation. The current references use `D:\SPT`.
-3. Update the installed-game path used by `Tests/CheckClientHooks.ps1` if necessary. Fika regression tests also reference the installed Fika server DLL.
-4. Run from the repository root:
-
-```powershell
-./build.ps1
-```
-
-The script builds both components, checks installed client hooks, runs the automated regressions against synthetic profiles, and produces **`dist/`** and **`TraktorPerks-1.0.0.zip`**. It does not install the mod into a live game/backend folder.
-
-An optional read-only verification against the installed base game, WTT Content Backport, WTT Armory and Aishi metadata is available with `dotnet run --project Tests/TraktorPerks.Tests.csproj -- --verify-installed-weapons`. Its fixture path currently uses `D:\SPT\SPT_Runtime`. It constructs a test registry without starting the server or writing to live profiles.
-
-The `Preview` directory contains menu previews and the perk icon sheet. High-resolution icon sources and generation prompts are available under `Artwork/v2`.
+For a bug report please use the issue section either in GitHun or SPT forge.
